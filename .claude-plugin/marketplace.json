@@ -15,7 +15,7 @@
     },
     {
       "name": "whatsapp",
-      "description": "WhatsApp gratuito via MCP: ler, buscar, organizar conversas, resumir grupos e gerar relatórios.",
+      "description": "WhatsApp via MCP: ler, buscar, organizar conversas, resumir grupos e gerar relatórios.",
       "source": "./plugins/whatsapp",
       "category": "productivity"
     }
