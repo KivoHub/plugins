@@ -49,7 +49,7 @@ Licença MIT.
 
 ## whatsapp
 
-WhatsApp gratuito via MCP: ler e buscar mensagens, transcrever áudios, organizar conversas (tags, triagem, notas), resumir grupos, gerar relatórios e enviar mensagens individuais com confirmação. Conecte o número em [console.kivohub.ai/mcp](https://console.kivohub.ai/mcp). Servidor MCP: `https://wa-mcp.kivohub.ai/mcp` (OAuth 2.0).
+WhatsApp via MCP: ler e buscar mensagens, transcrever áudios, organizar conversas (tags, triagem, notas), resumir grupos, gerar relatórios e enviar mensagens individuais com confirmação. Conecte o número em [console.kivohub.ai/mcp](https://console.kivohub.ai/mcp). Servidor MCP: `https://wa-mcp.kivohub.ai/mcp` (OAuth 2.0).
 
 ```
 /plugin marketplace add KivoHub/plugins

@@ -1,7 +1,7 @@
 {
   "name": "whatsapp",
   "version": "1.0.0",
-  "description": "Conecte seu WhatsApp grátis (QR Code ou API oficial) via KivoHub MCP para ler, buscar, transcrever áudios, organizar conversas, acompanhar grupos, gerar relatórios e enviar mensagens individuais com segurança.",
+  "description": "Conecte seu WhatsApp (QR Code ou API oficial) ao KivoHub MCP para ler, buscar, transcrever áudios, organizar conversas, acompanhar grupos, gerar relatórios e enviar mensagens individuais com segurança.",
   "author": {
     "name": "KivoHub",
     "url": "https://kivohub.ai"

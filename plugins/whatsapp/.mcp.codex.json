@@ -1,8 +1,32 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "kivohub-whatsapp": {
-      "type": "http",
-      "url": "https://wa-mcp.kivohub.ai/mcp?src=codex"
+      "type": "streamable-http",
+      "url": "https://wa-mcp.kivohub.ai/mcp?src=codex",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://wa.kivohub.ai/oauth/authorize",
+            "tokenUrl": "https://wa.kivohub.ai/oauth/token",
+            "registrationUrl": "https://wa.kivohub.ai/oauth/register",
+            "resource": "https://wa-mcp.kivohub.ai/mcp",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "numbers:read",
+              "numbers:manage",
+              "messages:read",
+              "messages:send",
+              "groups:read",
+              "chats:organize",
+              "reports:read"
+            ]
+          }
+        }
+      }
     }
   }
 }
