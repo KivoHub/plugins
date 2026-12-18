@@ -46,3 +46,14 @@ das perguntas nem o IP. Há limite de uso por IP e global. Detalhes em
 [kivohub.ai/privacidade](https://kivohub.ai/privacidade#pesquisa-de-leis).
 
 Licença MIT.
+
+## whatsapp
+
+WhatsApp gratuito via MCP: ler e buscar mensagens, transcrever áudios, organizar conversas (tags, triagem, notas), resumir grupos, gerar relatórios e enviar mensagens individuais com confirmação. Conecte o número em [console.kivohub.ai/mcp](https://console.kivohub.ai/mcp). Servidor MCP: `https://wa-mcp.kivohub.ai/mcp` (OAuth 2.0).
+
+```
+/plugin marketplace add KivoHub/plugins
+/plugin install whatsapp@kivohub
+```
+
+Só o servidor: `claude mcp add --transport http kivohub-whatsapp "https://wa-mcp.kivohub.ai/mcp"`
